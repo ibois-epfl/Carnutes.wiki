@@ -3,7 +3,10 @@
 You will find here the documentation for Carnutes. <br>
 _Vous trouverez ici la documentation de base pour Carnutes_
 
+![06_09_2024_Carnutes_illustration](https://github.com/user-attachments/assets/c3246671-b47f-4259-94e0-defe1d6aa766)
+
 ## 3 parts: 
+
 
 - [Very basics (en)](./very_basics) 
 - [les bases (fr)](./les_bases)

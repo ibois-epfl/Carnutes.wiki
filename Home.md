@@ -4,7 +4,7 @@ You will find here the documentation for Carnutes. <br>
 
 ![06_09_2024_Carnutes_illustration](https://github.com/user-attachments/assets/c3246671-b47f-4259-94e0-defe1d6aa766)
 
-## 3 parts: 
+## 2 parts: 
 
 
 - [Very basics (en)](./very_basics) 
@@ -12,7 +12,3 @@ You will find here the documentation for Carnutes. <br>
 
 - [Commands (en)](./Commands):
 > where all the commands are documented and illustrated
-
-
-- [Logic (en)](./Logic):
-> where the general logic and structure of carnutes is laid out 

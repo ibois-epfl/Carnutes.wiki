@@ -9,9 +9,9 @@ This happens in two steps:
 
 - Second, you must select the (poly)line element wou want to replace with a roundwood element. Thanks to the previous step, we know its intersections and can orient the real roundwood element properly
 
-## result:
-Hoera, here is your tree !
 <p align="center"><img width="50%" alt="Screenshot 2025-02-01 at 13 52 24" src="https://github.com/user-attachments/assets/4ee1d7a2-bd28-4c62-a5db-255e6f67c083" />
 
 ## result:
+Hoera, here is your tree !
+
 <p align="center"><img width="50%" alt="Screenshot 2025-02-01 at 14 26 04" src="https://github.com/user-attachments/assets/8c3b0bd7-81a5-419c-add4-4eec0626a798" />
